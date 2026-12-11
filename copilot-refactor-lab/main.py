@@ -6,7 +6,7 @@ A simple Python module containing sorting and mathematical
 utility functions.
 """
 
-
+#It has been refactored.
 def bubble_sort(arr):
     """
     Sort a list of numbers in ascending order using Bubble Sort.
@@ -33,6 +33,7 @@ def bubble_sort(arr):
     return arr
 
 
+#It has been simplified.
 def sum_of_squares(numbers):
     """
     Calculate the sum of the squares of all numbers.
