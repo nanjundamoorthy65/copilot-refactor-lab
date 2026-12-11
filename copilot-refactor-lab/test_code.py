@@ -55,4 +55,3 @@ def test_sum_of_squares_zero():
 
 def test_sum_of_squares_floats():
     assert sum_of_squares([1.5, 2.0]) == pytest.approx(6.25)
-pytest
